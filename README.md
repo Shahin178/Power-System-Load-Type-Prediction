@@ -146,4 +146,4 @@ This notebook classifies the load type associated with each recorded observation
 
 ## Author
 
-Add your name and contact or GitHub profile here before submitting, if required by your institution.
+Shahin Bano
